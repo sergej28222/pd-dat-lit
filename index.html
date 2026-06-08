@@ -1,0 +1,44 @@
+html<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skroderdienas Silmačos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Rūdolfs Blaumanis: "Skroderdienas Silmačos"</h1>
+        <p>Digitālais literatūras projekts | Autors: Serhii Iliushchenko</p>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <h2>Par lugu</h2>
+            <p><strong>"Skroderdienas Silmačos"</strong> ir slavenākā latviešu sadzīves komēdija, ko 1901. gadā sarakstīja Rūdolfs Blaumanis. Tā stāsta par saspringtu un jautru nedēļu kādā Latvijas lauku sētā pirms Jāņu svinēšanas.</p>
+        </section>
+
+        <section class="interactive-section">
+            <h2>Lugas tēli</h2>
+            <p>Noklikšķini uz pogas, lai uzzinātu vairāk par lugas galvenajiem varoņiem!</p>
+            
+            <div class="buttons-container">
+                <button onclick="showCharacter('Antonija')">Antonija</button>
+                <button onclick="showCharacter('Aleksis')">Aleksis un Elīna</button>
+                <button onclick="showCharacter('Vecenes')">Trīs vecenes</button>
+                <button onclick="showCharacter('Abrams')">Ābrams</button>
+            </div>
+
+            <div id="character-info" class="info-box">
+                <p>Izvēlies tēlu, lai redzētu aprakstu.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Digitālais risinājums literatūrā</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
